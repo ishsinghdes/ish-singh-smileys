@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://ish-singh-smileys.bronzedune16384.chatgpt.site/sitemap.xml
+Sitemap: https://www.ishsingh.co/sitemap.xml
